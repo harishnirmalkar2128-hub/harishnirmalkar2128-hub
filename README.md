@@ -1,35 +1,34 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&text=Harish%20Nirmalkar&fontSize=48&fontAlignY=35" width="100%">
 <p align="center">
-  🛡️ Cyber Security | ☁️ Cloud Infrastructure | 🌐 Network Defense
+  ☁️ Cloud & IT Infrastructure | 🐧 Linux Administration | 🌐 Networking
 </p>
 <br>
 
 <p align="left">
   <!-- Profile Views Counter -->
   <img src="https://komarev.com/ghpvc/?username=harishnirmalkar2128-hub&color=0e75a7&style=flat-square" alt="Profile Views" />
-
+</p>
 
 # 💫 About Me:
-I'm Harish Nirmalkar, MCA student at Rungta International Skills University, Bhilai, now stepping into my Cyber Security & Cloud Computing journey.<br>
+I'm **Harish Nirmalkar**, an MCA student at **Rungta International Skills University, Bhilai**, building my career in **Cloud Computing, IT Infrastructure, and System Administration**.<br>
 
-I am passionate about Network Defense, Cloud Infrastructure, and AI-powered Security Tools. My focus is to build a strong foundation in IT Infrastructure, Cyber Security Management, and Cloud Platforms (Azure + AWS).<br>
+I enjoy hands-on technical work—setting up virtual machines, configuring networks, and solving real-world system issues. My goal is to build a strong, practical foundation in Linux, Networking, and Enterprise IT Tools.<br>
 
-Every day is a fresh start to learn and grow 🌐🛡️ <br><br>
+Every day is a fresh start to learn and grow 🌐🚀 <br><br>
 
 🔭 **Currently Diving Into:**<br>
-- 🖥️ **PC Hardware & Troubleshooting** — RAM, motherboard, BIOS/UEFI, printers, diagnostic tools.<br>
-- 🐧 **Operating Systems (Windows + Linux)** — Installation, dual boot, PowerShell, WSL, Linux commands, OS security patches.<br>
-- 🌐 **Networking Essentials** — OSI model, IP addressing, subnetting, DNS/DHCP, Wireshark monitoring, firewall basics.<br>
-- ☁️ **Cloud Computing (Azure + AWS)** — IAM, storage, networking, monitoring, automation, VPC, Route 53.<br>
-- 🔒 **Cyber Security Tools** — Fortinet firewall, IDS/IPS, VPN, SSL/TLS, Splunk, Grafana, AI-powered monitoring.<br>
-- 📊 **Service Desk Tools** — Jira, ServiceNow, Zoho Desk, Nagios monitoring.<br>
-- 🧠 **Behavioral & Communication Skills** — Risk communication, compliance awareness, professional documentation, interview prep.<br><br>
+- 🖥️ **PC Hardware & Troubleshooting** — Motherboards, RAM, ROM, SMPS, BIOS/UEFI, and system diagnostics.<br>
+- 🐧 **Operating Systems & Virtualization** — Windows 10/11 (CMD), Ubuntu, CentOS, and Kali Linux inside VMware.<br>
+- 🌐 **Networking & Labs** — OSI model, IPv4/IPv6 addressing, subnetting, DNS/DHCP, and Cisco Packet Tracer topologies.<br>
+- ☁️ **Cloud & AI Path** — Exploring cloud infrastructure fundamentals (AWS & Azure) and AI-assisted workflows.<br>
+- 📊 **IT Service Desk & Monitoring** — Jira, ServiceNow, Zoho Desk, and Nagios monitoring.<br>
+- 🧠 **Professional & Communication Skills** — Clear documentation, structured lab reports, and interview preparation.<br><br>
 
-🚀 **2026 Focus: Communication & Growth**<br>
-Cyber Security is not just about tools — it’s about **explaining risks clearly**. This year I’m sharpening:<br>
-- 🗣️ **English Communication** — simple, clear explanations of security risks.<br>
-- ✍️ **Documentation & Writing** — professional README files, GitHub commits, and lab reports.<br>
-- 🎯 **Mindset Approach** — balancing technical depth with soft skills, step by step.<br><br>
+🚀 **2026 Focus: Consistency & Hands-On Proof**<br>
+Real skills come from building and documenting step by step. This year I am focusing on:<br>
+- 🧪 **Self-Executed Labs** — Testing Linux server admin, networking, and monitoring setups in VMware.<br>
+- ✍️ **Clear Documentation** — Writing clean README files, step-by-step lab guides, and structured GitHub commits.<br>
+- 🗣️ **Simple Communication** — Explaining technical concepts clearly and confidently.<br>
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harish-nirmalkar-b23776394)
@@ -38,8 +37,14 @@ Cyber Security is not just about tools — it’s about **explaining risks clear
 
 # 💻 Tech Stack & Tools:
 
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white) ![Amazon AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Red Hat](https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=red-hat&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Cisco](https://img.shields.io/badge/Cisco-1CA586?style=for-the-badge&logo=cisco&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-%234D4D4D.svg?style=for-the-badge&logo=nmap&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white)
+**Operating Systems & Virtualization:**<br>
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![CentOS](https://img.shields.io/badge/CentOS-262577?style=for-the-badge&logo=centos&logoColor=white) ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) ![Windows 11](https://img.shields.io/badge/Windows%2011-%230079d5.svg?style=for-the-badge&logo=Windows%2011&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
 
+**Networking & Cloud Fundamentals:**<br>
+![Cisco](https://img.shields.io/badge/Cisco-1CA586?style=for-the-badge&logo=cisco&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white) ![Amazon AWS](https://img.shields.io/badge/Amazon_AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
+**IT Service Desk, Monitoring & AI:**<br>
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white) ![Zoho Desk](https://img.shields.io/badge/Zoho_Desk-2C9E4B?style=for-the-badge&logo=zoho&logoColor=white) ![Nagios](https://img.shields.io/badge/Nagios-000000?style=for-the-badge&logo=nagios&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
 ## 📝 Latest Medium Articles
 <!-- BLOG-POST-LIST:START -->
 - [Why I Switched My Focus to Cloud &amp; AI](https://harishnirmalkar2128.medium.com/why-i-switched-my-focus-to-cloud-ai-3f9c0608724c?source=rss-0d96290e0123------2)
