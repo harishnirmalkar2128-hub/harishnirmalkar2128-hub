@@ -9,26 +9,35 @@
   <img src="https://komarev.com/ghpvc/?username=harishnirmalkar2128-hub&color=0e75a7&style=flat-square" alt="Profile Views" />
 </p>
 
-# 💫 About Me:
-I'm **Harish Nirmalkar**, an MCA student at **Rungta International Skills University, Bhilai**, building my career in **Cloud Computing, IT Infrastructure, and System Administration**.<br>
+# Hi there, I'm Harish Nirmalkar 👋
 
-I enjoy hands-on technical work—setting up virtual machines, configuring networks, and solving real-world system issues. My goal is to build a strong, practical foundation in Linux, Networking, and Enterprise IT Tools.<br>
+### 💫 About Me
+I'm **Harish Nirmalkar**, an MCA student at **Rungta International Skills University, Bhilai**, building my career in **IT Infrastructure, System Administration, and Cloud Computing**.
 
-Every day is a fresh start to learn and grow 🌐🚀 <br><br>
+I enjoy hands-on technical work—understanding computer hardware, configuring operating systems, working with networks, and troubleshooting common IT issues. My goal is to build a strong, practical foundation in **IT Support, Linux, Windows, and Networking**.
 
-🔭 **Currently Diving Into:**<br>
-- 🖥️ **PC Hardware & Troubleshooting** — Motherboards, RAM, ROM, SMPS, BIOS/UEFI, and system diagnostics.<br>
-- 🐧 **Operating Systems & Virtualization** — Windows 10/11 (CMD), Ubuntu, CentOS, and Kali Linux inside VMware.<br>
-- 🌐 **Networking & Labs** — OSI model, IPv4/IPv6 addressing, subnetting, DNS/DHCP, and Cisco Packet Tracer topologies.<br>
-- ☁️ **Cloud & AI Path** — Exploring cloud infrastructure fundamentals (AWS & Azure) and AI-assisted workflows.<br>
-- 📊 **IT Service Desk & Monitoring** — Jira, ServiceNow, Zoho Desk, and Nagios monitoring.<br>
-- 🧠 **Professional & Communication Skills** — Clear documentation, structured lab reports, and interview preparation.<br><br>
+Every day is a fresh start to learn and grow 🌐🚀
 
-🚀 **2026 Focus: Consistency & Hands-On Proof**<br>
-Real skills come from building and documenting step by step. This year I am focusing on:<br>
-- 🧪 **Self-Executed Labs** — Testing Linux server admin, networking, and monitoring setups in VMware.<br>
-- ✍️ **Clear Documentation** — Writing clean README files, step-by-step lab guides, and structured GitHub commits.<br>
-- 🗣️ **Simple Communication** — Explaining technical concepts clearly and confidently.<br>
+---
+
+### 🔭 Currently Diving Into
+
+- 🖥️ **PC Hardware & Troubleshooting** — Memory, Storage, Processor, Motherboard, BIOS, SMPS, NIC, PCIe, SATA/PATA, Ports, Slots, Cables, and Hardware Diagnostics.
+- 💻 **Operating Systems & Administration** — Windows 10/11, Ubuntu, CentOS, Linux Fundamentals, CMD Commands, Linux Commands, CLI/GUI, SSH, RDP/XRDP, and Kiosk Mode.
+- ⚙️ **Virtualization & System Tools** — Hyper-V, Virtualization, Network Adapter Configuration, IP Configuration, Windows Hello, and Remote Desktop.
+- 🌐 **Networking Fundamentals & Labs** — IPv4/IPv6, IP Addressing, Network Classes, Router, Switch, Hub, Repeater, Firewall, Access Point, Network Topologies, VLAN, DHCP (DORA), and Static IP.
+- 🛡️ **Cybersecurity Fundamentals** — CIA Triad, Phishing, Packet Sniffing, DoS, MITM Attacks, and Network Traffic Analysis using Wireshark.
+- 📊 **Microsoft Office & Productivity Tools** — MS Word, Excel, PowerPoint, Outlook, and Teams.
+
+---
+
+### 🚀 2026 Focus: Consistency & Hands-On Proof
+
+Real skills come from building and documenting step by step. This year I am focusing on:
+
+- 🧪 **Self-Executed Labs** — Practising hardware troubleshooting, Windows/Linux commands, IP configuration, networking, SSH, and virtualization.
+- ✍️ **Clear Documentation** — Writing clean README files, step-by-step lab guides, and structured GitHub commits.
+- 🗣️ **Simple Communication** — Explaining technical concepts clearly and confidently.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harish-nirmalkar-b23776394)
